@@ -1,0 +1,37 @@
+name: Bug report
+description: Something is not working
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: input
+    id: pc-version
+    attributes:
+      label: PC app version
+      description: Settings → About in the PC app.
+      placeholder: "0.3.0"
+  - type: input
+    id: phone
+    attributes:
+      label: Phone model and Android version
+      placeholder: "TECNO LJ6, Android 16"
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where does it happen?
+      options:
+        - PC app
+        - Phone app
+        - Pairing
+        - Backup / transfer
+        - Other
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else?
+      description: Screenshots help. Please do not attach private photos.
