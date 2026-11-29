@@ -14,6 +14,10 @@
   &nbsp;·&nbsp; Android app: Google Play (coming soon)
 </p>
 
+<p align="center">
+  <img src="assets/screenshots/overview.png" width="860" alt="Gallerya Backup for Windows: overview with backup status" />
+</p>
+
 ---
 
 ## What it is
@@ -45,6 +49,12 @@ your PC, over your own network.
   or mirroring the phone's own folders. Original files and dates are kept as they are.
 - **Several phones.** Each phone backs up into its own folder.
 - **Starts with Windows.** Runs quietly in the tray and updates itself.
+
+## Screenshots
+
+| Phones | Activity |
+| --- | --- |
+| <img src="assets/screenshots/phones.png" alt="Paired phones with photo, video and size counts" /> | <img src="assets/screenshots/activity.png" alt="Activity log with an icon for every event" /> |
 
 ## How it works
 
